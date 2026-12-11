@@ -1,0 +1,8 @@
+{
+  "width": 45, "height": 30, "requests": 18300, "duration_s": 300,
+  "failure_fraction": 0.04, "request_seed": 87001, "failure_seed": 87002,
+  "link_ms": 2, "retry_ms": 8, "timeout_ms": 150, "flood_ttl": 40,
+  "probe_interval_s": 5, "probe_offset_s": 2, "window_s": 10,
+  "recovery_margin_pp": 1, "recovery_windows": 2,
+  "scenarios": {"stable": [], "churn": [[60,90],[120,150],[180,210],[240,270]], "mass": [[150,300]]}
+}
